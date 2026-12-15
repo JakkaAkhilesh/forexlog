@@ -1505,5 +1505,22 @@
     "exit_price": 77.87999725341797,
     "exit_time": "2026-12-14 18:06:26",
     "pnl": 2.5
+  },
+  {
+    "id": 488,
+    "time": "2026-12-15 14:24:51",
+    "strategy": "LIQ_DIRECT_OIL_M15_NY",
+    "symbol": "OILCash",
+    "timeframe": "M15",
+    "direction": "BUY",
+    "entry": 76.65,
+    "sl": 76.38,
+    "tp1": 77.06,
+    "tp_max": 77.73,
+    "lot": 0.07,
+    "risk_usd": 2.0,
+    "decision": "pending",
+    "reason": null,
+    "outcome": null
   }
 ]
