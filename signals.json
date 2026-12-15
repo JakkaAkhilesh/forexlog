@@ -1498,8 +1498,12 @@
     "tp_max": 78.43,
     "lot": 0.1,
     "risk_usd": 2.0,
-    "decision": "pending",
+    "decision": "entered",
     "reason": null,
-    "outcome": null
+    "outcome": "tp2_trail",
+    "current_sl": 77.63,
+    "exit_price": 77.87999725341797,
+    "exit_time": "2026-12-14 18:06:26",
+    "pnl": 2.5
   }
 ]
