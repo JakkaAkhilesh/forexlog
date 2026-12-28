@@ -1526,5 +1526,22 @@
     "exit_price": 76.37000274658203,
     "exit_time": "2026-12-15 15:25:42",
     "pnl": -2.07
+  },
+  {
+    "id": 508,
+    "time": "2026-12-28 12:43:47",
+    "strategy": "ADX_GOLD_H4",
+    "symbol": "GOLD",
+    "timeframe": "H4",
+    "direction": "SELL",
+    "entry": 3606.5,
+    "sl": 3657.14,
+    "tp1": 3530.55,
+    "tp_max": 3403.96,
+    "lot": 0.01,
+    "risk_usd": 2.0,
+    "decision": "pending",
+    "reason": null,
+    "outcome": null
   }
 ]
