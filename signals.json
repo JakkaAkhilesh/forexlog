@@ -1600,8 +1600,12 @@
     "tp_max": 80.31,
     "lot": 0.13,
     "risk_usd": 2.0,
-    "decision": "pending",
+    "decision": "entered",
     "reason": null,
-    "outcome": null
+    "outcome": "sl_hit",
+    "current_sl": 79.51,
+    "exit_price": 79.44999694824219,
+    "exit_time": "2026-12-29 17:11:50",
+    "pnl": -2.75
   }
 ]
